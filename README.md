@@ -5,9 +5,11 @@
 
 ## ⬇️ Télécharger / Download
 
-**[Intro Maker pour Mac (dernière version)](https://github.com/nexwavedj/intro-maker-releases/releases/latest/download/Intro-Maker.dmg)**
+- **[Mac Apple Silicon (M1, M2, M3, M4…)](https://github.com/nexwavedj/intro-maker-releases/releases/latest/download/Intro-Maker.dmg)** — *Apple Silicon Mac*
+- **[Mac Intel](https://github.com/nexwavedj/intro-maker-releases/releases/latest/download/Intro-Maker-Intel.dmg)** — *Intel Mac*
 
-- Mac Apple Silicon (M1 ou plus récent), macOS 12 ou plus — *Apple Silicon Mac (M1 or newer), macOS 12 or later*
+- macOS 12 ou plus — *macOS 12 or later*
+- Quel Mac ? Menu  → À propos de ce Mac : « Puce Apple » ou « Processeur Intel ». — *Which Mac? Apple menu → About This Mac: “Apple chip” or “Intel processor”.*
 - App signée et validée par Apple — *Signed and notarised by Apple*
 
 ## Installation
